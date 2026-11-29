@@ -47,6 +47,13 @@
      "payout": 0,
      "refund": 0,
      "hits": []
+    },
+    "オリジナル版": {
+     "points": 13,
+     "invest": 1300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
     }
    }
   },
@@ -92,6 +99,13 @@
      "hits": []
     },
     "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
      "points": 0,
      "invest": 0,
      "payout": 0,
@@ -147,6 +161,13 @@
      "payout": 0,
      "refund": 0,
      "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
     }
    }
   },
@@ -197,6 +218,13 @@
      "payout": 0,
      "refund": 0,
      "hits": []
+    },
+    "オリジナル版": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
     }
    }
   },
@@ -218,7 +246,7 @@
      6
     ]
    ],
-   "marks": "◎10→圏外 ◯4→圏外 ▲15→1着 ☆2→3着",
+   "marks": "◎10→13着 ◯4→9着 ▲15→1着 ☆2→3着",
    "books": {
     "全部入り": {
      "points": 8,
@@ -242,6 +270,13 @@
      "hits": []
     },
     "★★以上": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
      "points": 8,
      "invest": 800,
      "payout": 0,
@@ -297,6 +332,13 @@
      "payout": 0,
      "refund": 0,
      "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
     }
    }
   },
@@ -342,6 +384,13 @@
      "hits": []
     },
     "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
      "points": 0,
      "invest": 0,
      "payout": 0,
@@ -397,6 +446,13 @@
      "payout": 0,
      "refund": 0,
      "hits": []
+    },
+    "オリジナル版": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
     }
    }
   },
@@ -447,6 +503,13 @@
      "payout": 0,
      "refund": 0,
      "hits": []
+    },
+    "オリジナル版": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
     }
    }
   },
@@ -492,6 +555,13 @@
      "hits": []
     },
     "★★以上": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
      "points": 5,
      "invest": 500,
      "payout": 0,
