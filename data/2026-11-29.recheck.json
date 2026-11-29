@@ -149,6 +149,50 @@
      }
     ]
    }
+  ],
+  "202608050810": [
+   {
+    "checked_at": "2026-11-29 14:30:09",
+    "odds_time": "2026-11-29 13:35:31",
+    "post_time": "14:41",
+    "total": 200,
+    "rows": [
+     {
+      "bet_type": "馬連",
+      "combo": "06-07",
+      "nums": [
+       6,
+       7
+      ],
+      "amount": 100,
+      "odds_am": 4.5,
+      "odds_now": 4.5,
+      "ev_am": 0.423,
+      "ev_now": 0.423,
+      "ev_low_now": 0.373,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     },
+     {
+      "bet_type": "馬単",
+      "combo": "06>07",
+      "nums": [
+       6,
+       7
+      ],
+      "amount": 100,
+      "odds_am": 6.5,
+      "odds_now": 6.5,
+      "ev_am": 0.333,
+      "ev_now": 0.333,
+      "ev_low_now": 0.298,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     }
+    ]
+   }
   ]
  }
 }
