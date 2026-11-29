@@ -538,6 +538,102 @@
      }
     ]
    }
+  ],
+  "202608050812": [
+   {
+    "checked_at": "2026-11-29 16:04:49",
+    "odds_time": "2026-11-29 15:10:17",
+    "post_time": "16:15",
+    "total": 500,
+    "rows": [
+     {
+      "bet_type": "馬連",
+      "combo": "05-14",
+      "nums": [
+       5,
+       14
+      ],
+      "amount": 100,
+      "odds_am": 49.6,
+      "odds_now": 46.2,
+      "ev_am": 0.958,
+      "ev_now": null,
+      "ev_low_now": null,
+      "judge_am": "pass",
+      "judge_now": "",
+      "flags": []
+     },
+     {
+      "bet_type": "馬連",
+      "combo": "07-14",
+      "nums": [
+       7,
+       14
+      ],
+      "amount": 100,
+      "odds_am": 33.4,
+      "odds_now": 33.5,
+      "ev_am": 0.833,
+      "ev_now": null,
+      "ev_low_now": null,
+      "judge_am": "pass",
+      "judge_now": "",
+      "flags": []
+     },
+     {
+      "bet_type": "馬単",
+      "combo": "14>05",
+      "nums": [
+       14,
+       5
+      ],
+      "amount": 100,
+      "odds_am": 139.0,
+      "odds_now": 132.4,
+      "ev_am": 1.206,
+      "ev_now": null,
+      "ev_low_now": null,
+      "judge_am": "buy",
+      "judge_now": "",
+      "flags": []
+     },
+     {
+      "bet_type": "馬単",
+      "combo": "14>07",
+      "nums": [
+       14,
+       7
+      ],
+      "amount": 100,
+      "odds_am": 98.7,
+      "odds_now": 94.7,
+      "ev_am": 1.056,
+      "ev_now": null,
+      "ev_low_now": null,
+      "judge_am": "apparent",
+      "judge_now": "",
+      "flags": []
+     },
+     {
+      "bet_type": "3連複",
+      "combo": "05-07-14",
+      "nums": [
+       5,
+       7,
+       14
+      ],
+      "amount": 100,
+      "odds_am": 59.5,
+      "odds_now": 57.6,
+      "ev_am": 0.646,
+      "ev_now": null,
+      "ev_low_now": null,
+      "judge_am": "pass",
+      "judge_now": "",
+      "flags": []
+     }
+    ]
+   }
   ]
  }
 }
