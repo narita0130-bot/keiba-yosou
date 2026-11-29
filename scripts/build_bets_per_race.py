@@ -19,3 +19,14 @@ for rid in order:
         if os.path.exists(out): os.remove(out)
         time.sleep(20)
     time.sleep(3)
+
+# 1レースずつ作った買い目を発走順に結合して data/<日付>.all.bets.csv に書く
+import glob
+rows = []
+for f in glob.glob(f"{OUT}/*.bets.csv"):
+    rows += list(csv.DictReader(open(f, encoding="utf-8-sig")))
+if rows:
+    rows.sort(key=lambda r: (r["post_time"], r["race_id"]))
+    with open(f"{R}/data/{D}.all.bets.csv", "w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
+    print(f"wrote data/{D}.all.bets.csv  {len(rows)}点 / {len({r['race_id'] for r in rows})}レース")
