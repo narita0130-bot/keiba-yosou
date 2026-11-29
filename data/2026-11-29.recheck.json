@@ -289,6 +289,159 @@
      }
     ]
    }
+  ],
+  "202608050811": [
+   {
+    "checked_at": "2026-11-29 15:03:56",
+    "odds_time": "2026-11-29 14:10:16",
+    "post_time": "15:15",
+    "total": 800,
+    "rows": [
+     {
+      "bet_type": "馬連",
+      "combo": "10-11",
+      "nums": [
+       10,
+       11
+      ],
+      "amount": 100,
+      "odds_am": 6.7,
+      "odds_now": 6.4,
+      "ev_am": 0.414,
+      "ev_now": 0.408,
+      "ev_low_now": 0.372,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": [
+       "トリガミ"
+      ]
+     },
+     {
+      "bet_type": "馬連",
+      "combo": "03-11",
+      "nums": [
+       3,
+       11
+      ],
+      "amount": 100,
+      "odds_am": 8.1,
+      "odds_now": 7.8,
+      "ev_am": 0.4,
+      "ev_now": 0.43,
+      "ev_low_now": 0.399,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": [
+       "トリガミ"
+      ]
+     },
+     {
+      "bet_type": "馬単",
+      "combo": "11>10",
+      "nums": [
+       11,
+       10
+      ],
+      "amount": 100,
+      "odds_am": 13.3,
+      "odds_now": 13.1,
+      "ev_am": 0.414,
+      "ev_now": 0.425,
+      "ev_low_now": 0.387,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     },
+     {
+      "bet_type": "馬単",
+      "combo": "11>03",
+      "nums": [
+       11,
+       3
+      ],
+      "amount": 100,
+      "odds_am": 15.1,
+      "odds_now": 14.7,
+      "ev_am": 0.389,
+      "ev_now": 0.421,
+      "ev_low_now": 0.393,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     },
+     {
+      "bet_type": "馬単",
+      "combo": "11>07",
+      "nums": [
+       11,
+       7
+      ],
+      "amount": 100,
+      "odds_am": 34.8,
+      "odds_now": 34.2,
+      "ev_am": 0.706,
+      "ev_now": 0.785,
+      "ev_low_now": 0.751,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     },
+     {
+      "bet_type": "3連複",
+      "combo": "03-10-11",
+      "nums": [
+       3,
+       10,
+       11
+      ],
+      "amount": 100,
+      "odds_am": 8.6,
+      "odds_now": 8.6,
+      "ev_am": 0.243,
+      "ev_now": 0.268,
+      "ev_low_now": 0.219,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     },
+     {
+      "bet_type": "3連複",
+      "combo": "07-10-11",
+      "nums": [
+       7,
+       10,
+       11
+      ],
+      "amount": 100,
+      "odds_am": 20.0,
+      "odds_now": 19.8,
+      "ev_am": 0.434,
+      "ev_now": 0.481,
+      "ev_low_now": 0.406,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     },
+     {
+      "bet_type": "3連複",
+      "combo": "03-07-11",
+      "nums": [
+       3,
+       7,
+       11
+      ],
+      "amount": 100,
+      "odds_am": 28.2,
+      "odds_now": 27.9,
+      "ev_am": 0.491,
+      "ev_now": 0.588,
+      "ev_low_now": 0.508,
+      "judge_am": "pass",
+      "judge_now": "pass",
+      "flags": []
+     }
+    ]
+   }
   ]
  }
 }
