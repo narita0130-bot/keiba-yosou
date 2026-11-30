@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-30",
+ "source": "Logic@競馬（無料注目馬、8R・11R・12Rは厳選＝未受領）",
+ "races": [
+  {
+   "race_id": "202605050901",
+   "venue": "東京",
+   "race_no": 1,
+   "horses": [
+    {
+     "name": "ミーアキース",
+     "umaban": 11
+    },
+    {
+     "name": "クールランナー",
+     "umaban": 14
+    }
+   ]
+  },
+  {
+   "race_id": "202605050902",
+   "venue": "東京",
+   "race_no": 2,
+   "horses": [
+    {
+     "name": "テンポアニマート",
+     "umaban": 8
+    },
+    {
+     "name": "ドナズエクリプス",
+     "umaban": 14
+    }
+   ]
+  },
+  {
+   "race_id": "202605050903",
+   "venue": "東京",
+   "race_no": 3,
+   "horses": [
+    {
+     "name": "アオイノリプー",
+     "umaban": 5
+    },
+    {
+     "name": "シャインフォード",
+     "umaban": 7
+    }
+   ]
+  },
+  {
+   "race_id": "202605050907",
+   "venue": "東京",
+   "race_no": 7,
+   "horses": [
+    {
+     "name": "ロスパレドネス",
+     "umaban": 6
+    },
+    {
+     "name": "スターエンブレム",
+     "umaban": 11
+    }
+   ]
+  },
+  {
+   "race_id": "202605050909",
+   "venue": "東京",
+   "race_no": 9,
+   "horses": [
+    {
+     "name": "アイムオンアロール",
+     "umaban": 11
+    },
+    {
+     "name": "ヴァンクライ",
+     "umaban": 13
+    }
+   ]
+  },
+  {
+   "race_id": "202605050910",
+   "venue": "東京",
+   "race_no": 10,
+   "horses": [
+    {
+     "name": "パイシャオピン",
+     "umaban": 5
+    },
+    {
+     "name": "ニシノジェダイ",
+     "umaban": 11
+    }
+   ]
+  }
+ ]
+}
