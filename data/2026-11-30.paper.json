@@ -63,6 +63,70 @@
      "hits": []
     }
    }
+  },
+  "202605050909": {
+   "top3": [
+    [
+     12,
+     "トルタパスカリーナ",
+     3
+    ],
+    [
+     8,
+     "ブレイクソロ",
+     7
+    ],
+    [
+     2,
+     "ベルウッドディープ",
+     1
+    ]
+   ],
+   "marks": "",
+   "books": {
+    "全部入り": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "両◎軸版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "Logic単勝": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
   }
  }
 }
