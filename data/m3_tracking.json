@@ -572,11 +572,17 @@
    "date": "2026-11-29",
    "invest": 300,
    "payout": 0
+  },
+  {
+   "race_id": "202605050907",
+   "date": "2026-11-30",
+   "invest": 300,
+   "payout": 0
   }
  ],
  "total": {
-  "races": 95,
-  "invest": 27100,
+  "races": 96,
+  "invest": 27400,
   "payout": 6310
  }
 }
