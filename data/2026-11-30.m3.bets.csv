@@ -1,0 +1,4 @@
+﻿date,race_id,jyo_code,venue,race_no,post_time,bet_type,bet_type_code,combo,amount,group_id,group_method,group_points,odds,ninki,ev,ev_low,judge,source,odds_time
+20261130,202605050907,05,東京,7,13:15,馬連,4,08-14,100,G001,nagashi,3,47.1,20,0.984,0.874,pass,ref,2026-11-30 10:10:42
+20261130,202605050907,05,東京,7,13:15,馬単,6,08>14,100,G002,nagashi_1st,4,124.1,55,1.118,0.925,apparent,ref,2026-11-30 10:10:42
+20261130,202605050907,05,東京,7,13:15,3連複,7,03-08-14,100,G003,nagashi,6,259.7,94,1.080,0.936,apparent,ref,2026-11-30 10:10:42
