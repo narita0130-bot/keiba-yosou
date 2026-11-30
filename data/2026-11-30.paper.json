@@ -127,6 +127,72 @@
      "hits": []
     }
    }
+  },
+  "202605050910": {
+   "top3": [
+    [
+     5,
+     "パイシャオピン",
+     3
+    ],
+    [
+     14,
+     "ハクシンブライアン",
+     2
+    ],
+    [
+     6,
+     "セントラルヴァレー",
+     14
+    ]
+   ],
+   "marks": "",
+   "books": {
+    "全部入り": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "両◎軸版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "Logic単勝": {
+     "points": 2,
+     "invest": 200,
+     "payout": 620,
+     "refund": 0,
+     "hits": [
+      "単勝05 620円"
+     ]
+    }
+   }
   }
  }
 }
