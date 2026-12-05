@@ -13,6 +13,7 @@
 """
 import argparse
 import json
+import os
 import re
 import sys
 import time
@@ -69,7 +70,32 @@ RETRIES = 6
 # 朝のまとめ取得で取りこぼした（9/19）。2秒から倍々で計62秒まで粘る。
 
 
+# ブラウザで取ったページ（scripts/browser_dump.py が作るJSを、たかひろさんのPCのブラウザで実行して
+# 保存したファイル）を先に見る。2026-12-05、netkeiba がこの実行環境（米国のクラウド）からの
+# 接続を CloudFront で 403 にするようになったための代替経路。
+#   NETKEIBA_DUMP=ファイル[:ファイル...]  … 後ろのファイルほど優先（新しいオッズを後に並べる）
+#   NETKEIBA_OFFLINE=1                    … ファイルに無いURLは取りに行かず止める（推測で埋めない）
+_DUMP = None
+
+
+def _dump():
+    global _DUMP
+    if _DUMP is None:
+        _DUMP = {}
+        for p in filter(None, os.environ.get("NETKEIBA_DUMP", "").split(os.pathsep)):
+            with open(p, encoding="utf-8") as fh:
+                d = json.load(fh)
+            _DUMP.update(d.get("pages", {}))
+    return _DUMP
+
+
 def _get(url, referer=None):
+    pages = _dump()
+    if url in pages:
+        return pages[url].encode("utf-8")
+    if os.environ.get("NETKEIBA_OFFLINE") == "1":
+        raise SystemExit(f"{url} はブラウザ取得のファイルに無い（NETKEIBA_OFFLINE=1 のため取りに行かない）。"
+                         "オッズや馬番を推測で埋めないこと。")
     headers = {"User-Agent": UA}
     if referer:
         headers["Referer"] = referer
