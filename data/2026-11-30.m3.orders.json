@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-30",
+ "default_amount": 100,
+ "races": [
+  {
+   "race_id": "202605050907",
+   "orders": [
+    {
+     "kind": "馬連",
+     "method": "normal",
+     "combo": [
+      8,
+      14
+     ],
+     "source": "m3"
+    },
+    {
+     "kind": "馬単",
+     "method": "normal",
+     "combo": [
+      8,
+      14
+     ],
+     "source": "m3"
+    },
+    {
+     "kind": "3連複",
+     "method": "normal",
+     "combo": [
+      3,
+      8,
+      14
+     ],
+     "source": "m3"
+    }
+   ]
+  }
+ ]
+}

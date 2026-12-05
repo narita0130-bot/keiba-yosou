@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-30",
+ "source": "非馬 note 11/29 09:53（11/29&11/30の合併記事、購入済）。月曜東京7R★★★のみ。Logicは未受領",
+ "default_amount": 100,
+ "races": [
+  {
+   "race_id": "202605050907",
+   "orders": [
+    {
+     "kind": "馬連",
+     "method": "nagashi",
+     "axis": [
+      8
+     ],
+     "partners": [
+      14,
+      3,
+      5
+     ],
+     "source": "ref"
+    },
+    {
+     "kind": "馬単",
+     "method": "nagashi_1st",
+     "axis": [
+      8
+     ],
+     "partners": [
+      14,
+      3,
+      5,
+      4
+     ],
+     "source": "ref"
+    },
+    {
+     "kind": "3連複",
+     "method": "nagashi",
+     "axis": [
+      8
+     ],
+     "partners": [
+      14,
+      3,
+      5,
+      4
+     ],
+     "source": "ref"
+    }
+   ]
+  }
+ ]
+}

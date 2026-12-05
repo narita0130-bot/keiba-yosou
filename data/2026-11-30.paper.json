@@ -1,0 +1,198 @@
+{
+ "races": {
+  "202605050907": {
+   "top3": [
+    [
+     14,
+     "ステラデルークス",
+     1
+    ],
+    [
+     7,
+     "ファイアリービート",
+     16
+    ],
+    [
+     3,
+     "シンギュラリティ",
+     8
+    ]
+   ],
+   "marks": "◎8→13着 ◯14→1着 ▲3→3着 △5→8着 ☆4→11着",
+   "books": {
+    "全部入り": {
+     "points": 13,
+     "invest": 1300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 13,
+     "invest": 1300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "両◎軸版": {
+     "points": 15,
+     "invest": 1500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "Logic単勝": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050909": {
+   "top3": [
+    [
+     12,
+     "トルタパスカリーナ",
+     3
+    ],
+    [
+     8,
+     "ブレイクソロ",
+     7
+    ],
+    [
+     2,
+     "ベルウッドディープ",
+     1
+    ]
+   ],
+   "marks": "",
+   "books": {
+    "全部入り": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "両◎軸版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "Logic単勝": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050910": {
+   "top3": [
+    [
+     5,
+     "パイシャオピン",
+     3
+    ],
+    [
+     14,
+     "ハクシンブライアン",
+     2
+    ],
+    [
+     6,
+     "セントラルヴァレー",
+     14
+    ]
+   ],
+   "marks": "",
+   "books": {
+    "全部入り": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "両◎軸版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "Logic単勝": {
+     "points": 2,
+     "invest": 200,
+     "payout": 620,
+     "refund": 0,
+     "hits": [
+      "単勝05 620円"
+     ]
+    }
+   }
+  }
+ }
+}

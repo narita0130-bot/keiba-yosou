@@ -1,0 +1,574 @@
+{
+ "races": {
+  "202608050804": {
+   "top3": [
+    [
+     6,
+     "エンダードラゴン",
+     7
+    ],
+    [
+     5,
+     "テーオーカイザー",
+     1
+    ],
+    [
+     7,
+     "エブリデイ",
+     5
+    ]
+   ],
+   "marks": "◎12→5着 ◯7→3着 ▲5→2着 △1→7着 ☆4→8着",
+   "books": {
+    "全部入り": {
+     "points": 13,
+     "invest": 1300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 13,
+     "invest": 1300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 13,
+     "invest": 1300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050807": {
+   "top3": [
+    [
+     10,
+     "タイセイフレッサ",
+     1
+    ],
+    [
+     2,
+     "オテンバプリンセス",
+     4
+    ],
+    [
+     12,
+     "ゴールドドレッサ",
+     9
+    ]
+   ],
+   "marks": "◎10→1着 ◯11→4着 ▲8→6着 ☆6→9着",
+   "books": {
+    "全部入り": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050809": {
+   "top3": [
+    [
+     2,
+     "ノシェリー",
+     3
+    ],
+    [
+     15,
+     "ヴェルヴィエ",
+     4
+    ],
+    [
+     6,
+     "サトノヘラクレス",
+     2
+    ]
+   ],
+   "marks": "◎2→1着 ◯8→4着",
+   "books": {
+    "全部入り": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202608050809": {
+   "top3": [
+    [
+     1,
+     "ティアラード",
+     2
+    ],
+    [
+     8,
+     "セーニョレガーレ",
+     5
+    ],
+    [
+     3,
+     "マーゴットプレ",
+     1
+    ]
+   ],
+   "marks": "◎2→7着 ◯3→3着 ▲8→2着",
+   "books": {
+    "全部入り": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 4,
+     "invest": 400,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050810": {
+   "top3": [
+    [
+     15,
+     "ゴーゴーパンチ",
+     4
+    ],
+    [
+     16,
+     "アバレリュウ",
+     14
+    ],
+    [
+     2,
+     "ダイシンリンク",
+     6
+    ]
+   ],
+   "marks": "◎10→13着 ◯4→9着 ▲15→1着 ☆2→3着",
+   "books": {
+    "全部入り": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 1,
+     "invest": 100,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202608050810": {
+   "top3": [
+    [
+     12,
+     "メイショウソウタ",
+     5
+    ],
+    [
+     2,
+     "ハリウッドブルース",
+     9
+    ],
+    [
+     6,
+     "タガノエルー",
+     1
+    ]
+   ],
+   "marks": "◎6→3着 ◯7→4着",
+   "books": {
+    "全部入り": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 2,
+     "invest": 200,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050811": {
+   "top3": [
+    [
+     6,
+     "ゴーラッキー",
+     1
+    ],
+    [
+     11,
+     "ログラール",
+     7
+    ],
+    [
+     3,
+     "スピンザブラッド",
+     10
+    ]
+   ],
+   "marks": "◎10→5着 ◯5→7着 ▲6→1着",
+   "books": {
+    "全部入り": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 1,
+     "invest": 100,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202608050811": {
+   "top3": [
+    [
+     10,
+     "ルークススペイ",
+     1
+    ],
+    [
+     9,
+     "シゲルショウグン",
+     6
+    ],
+    [
+     11,
+     "ニシキギミッチー",
+     2
+    ]
+   ],
+   "marks": "◎11→3着 ◯10→1着 ▲3→7着 ☆7→4着",
+   "books": {
+    "全部入り": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 7,
+     "invest": 700,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 8,
+     "invest": 800,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202605050812": {
+   "top3": [
+    [
+     8,
+     "オンブズマン",
+     1
+    ],
+    [
+     9,
+     "カランダガン",
+     3
+    ],
+    [
+     16,
+     "ダノンデサイル",
+     2
+    ]
+   ],
+   "marks": "◎6→4着 ◯9→2着 ▲16→3着",
+   "books": {
+    "全部入り": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  },
+  "202608050812": {
+   "top3": [
+    [
+     5,
+     "レイピア",
+     2
+    ],
+    [
+     3,
+     "ヤブサメ",
+     4
+    ],
+    [
+     7,
+     "リリージョワ",
+     1
+    ]
+   ],
+   "marks": "◎14→5着 ◯5→1着 ▲7→3着",
+   "books": {
+    "全部入り": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "30倍以下": {
+     "points": 0,
+     "invest": 0,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "◎◯3点": {
+     "points": 3,
+     "invest": 300,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "★★以上": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    },
+    "オリジナル版": {
+     "points": 5,
+     "invest": 500,
+     "payout": 0,
+     "refund": 0,
+     "hits": []
+    }
+   }
+  }
+ }
+}
